@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Jost", sans-serif;
+  --font-mono: "Jost", sans-serif;
+  --color-canvas: oklch(0.94 0.03 85);
+  --color-ink: oklch(0.25 0.03 65);
+  --color-card: oklch(0.985 0.015 88);
+  --color-accent: oklch(0.5 0.1 75);
+  --color-gold: oklch(0.8 0.11 85);
+}
+
+html, body { @apply text-(--color-ink) font-body antialiased; scroll-behavior: smooth; }
+*, *::before, *::after { box-sizing: border-box; }
+
+body { background: radial-gradient(60rem 40rem at 10% 0%, oklch(0.91 0.08 90 / 0.9), transparent 60%), radial-gradient(50rem 40rem at 95% 25%, oklch(0.9 0.06 70 / 0.8), transparent 60%), radial-gradient(60rem 40rem at 30% 100%, oklch(0.92 0.05 100 / 0.9), transparent 60%), var(--color-canvas); background-attachment: fixed; }
+.dots { background: radial-gradient(30rem 24rem at 80% 30%, oklch(0.87 0.1 88 / 0.55), transparent 70%), radial-gradient(26rem 20rem at 15% 70%, oklch(0.89 0.06 65 / 0.5), transparent 70%); }
+.dots-dark { background-image: radial-gradient(30rem 20rem at 85% 0%, oklch(0.7 0.12 85 / 0.3), transparent 70%), radial-gradient(26rem 20rem at 10% 100%, oklch(0.6 0.08 65 / 0.3), transparent 70%); }
+.dm { font-family: var(--font-display); font-weight: 500; letter-spacing: -0.01em; }
+.mono { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.72rem; font-weight: 500; }
+
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes blink { 50% { opacity: 0.15; } }
+.marquee { animation: marquee 35s linear infinite; }
+.blink { animation: blink 1.6s steps(1) infinite; }
+@media (prefers-reduced-motion: reduce) { .marquee, .blink { animation: none; } html { scroll-behavior: auto; } }

@@ -1,0 +1,10 @@
+{
+  "name": "Aastha Rawat",
+  "short_name": "Aastha Rawat",
+  "description": "Fashion designer portfolio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3e9d6",
+  "theme_color": "#f3e9d6",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
